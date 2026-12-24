@@ -26,4 +26,4 @@ The fault and inspection sequence are based on my firsthand recollection. Origin
 - An operational server is the result of both hardware assembly and software deployment.
 - Later playback instability was a separate incident; the bent pins were on the original motherboard, **not** evidence that the replacement board was defective.
 
-[Return to project](README.md) · [Windows-to-Linux migration](migration.md) · [Operational troubleshooting](incident-report.md)
+[Return to project](README.md) · [Verification matrix](verification.md) · [Windows-to-Linux migration](migration.md) · [Operational troubleshooting](incident-report.md)

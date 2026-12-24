@@ -26,7 +26,10 @@
     "UFW",
     "Plex",
     "UniFi",
-    "Intel Quick Sync"
+    "Intel Quick Sync",
+    "Linux systems administration",
+    "IPv4 NAT",
+    "Incident troubleshooting"
   ],
   "outcomes": {
     "media_drives_retained": 3,
@@ -50,5 +53,7 @@
     "hardware_recovery": "assets/hardware-recovery.svg"
   },
   "repository_url": "https://github.com/CWL-Christian/CWL-PLEX",
-  "published_date": "2026-12-22"
+  "published_date": "2026-12-22",
+  "revised_date": "2026-12-24",
+  "verification": "verification.md"
 }

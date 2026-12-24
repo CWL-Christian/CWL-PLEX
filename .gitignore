@@ -1,0 +1,30 @@
+# Keep raw case-study material outside the public project.
+/private/
+/captures/
+/backups/
+/Plex Media Server/
+Preferences.xml
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.log.*
+*.pcap
+*.pcapng
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+*token*
+*password*
+credentials*
+__pycache__/
+*.pyc
+.DS_Store

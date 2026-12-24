@@ -60,4 +60,4 @@ Additional evidence:
 - Separate original evidence from recommendations. A pre/post file manifest, file hashes, backup restore and repeated unattended reboot test would strengthen formal proof. Those are not documented as completed during this migration.
 - Preserve media and Plex application state as separate backup categories. If migrating metadata or watched history is required, follow Plex's separate server-move procedure instead of this clean deployment approach.
 
-[Return to project](README.md) · [Replication runbook](operations.md)
+[Return to project](README.md) · [Verification matrix](verification.md) · [Replication runbook](operations.md)

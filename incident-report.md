@@ -10,7 +10,9 @@
 
 **Verification:** The operator confirmed Roku playback and visible media after the correction.
 
-## Incident B: Remote access (November–December 2026)
+## Incident B: Remote access
+
+November and December 2026
 
 Goal: stream existing media to authorized clients outside the home network using UniFi gateway port forwarding and UFW.
 
@@ -55,4 +57,4 @@ The output resolution also differed between observations. The evidence establish
 
 A working Linux deployment and remote stream were verified, with a configuration workaround for the reproduced green-screen symptom. Full long-duration stability, checksum validation and backup restoration are separate objectives.
 
-[Return to project](README.md)
+[Return to project](README.md) · [Verification matrix](verification.md)

@@ -119,4 +119,4 @@ If remote access is required, configure a destination-specific TCP forwarding ru
 - [ ] Backup and restore Plex state and important media separately; keep an independent verified copy.
 - [ ] Save a sanitized record of results, rollback and outstanding risks.
 
-[Return to project](README.md) · [Troubleshooting case study](incident-report.md)
+[Return to project](README.md) · [Verification matrix](verification.md) · [Troubleshooting case study](incident-report.md)
