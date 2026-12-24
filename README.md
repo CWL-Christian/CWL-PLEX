@@ -19,7 +19,8 @@ I later replaced Windows 10 with Linux Mint on the system SSD. I kept all three 
 |---|---|---|
 | Hardware recovery | The replacement board supported the completed build and subsequent Windows and Linux deployments. | [Inspection and replacement](hardware-build.md) |
 | Storage | A missing 4 TB drive reappeared during troubleshooting. All three NTFS volumes were mounted and existing media was visible. | [Sanitized inventory](migration.md#sanitized-inventory-evidence) |
-| Administration | SSH and a local tunnel worked from CachyOS. SFTP and Cockpit were configured. | [Access checks](verification.md) |
+| Administration | I manage the server through SSH and Cockpit and configured SFTP for file transfers. | [Access checks](verification.md) |
+| Headless restart | I reboot the server from the Cockpit terminal. The media drives mount automatically and Plex starts without manual intervention. | [Reboot observations](verification.md#headless-restarts) |
 | LAN service | Plex was active and returned HTTP 200 locally. A scoped UFW rule restored Roku playback. | [Local access incident](incident-report.md#incident-a-local-plex-access-blocked-october-11-2026) |
 | Remote service | A cellular client played 1080p with Direct Play and Plex Relay disabled. | [External playback](incident-report.md#incident-b-remote-access) |
 | Playback recovery | Disabling HEVC output restored normal playback in the observed H.264 hardware transcode. | [Before and after](incident-report.md#controlled-configuration-change) |
@@ -28,7 +29,7 @@ I later replaced Windows 10 with Linux Mint on the system SSD. I kept all three 
 
 ## Skills demonstrated
 
-PC assembly, hardware fault isolation, motherboard replacement, Windows-to-Linux migration, disk identification, UUID-based mount planning, NTFS interoperability, headless Linux administration, SSH, SFTP, systemd, UFW, IPv4 NAT, incident investigation, change planning, validation and rollback considerations.
+PC assembly, hardware fault isolation, motherboard replacement, Windows-to-Linux migration, disk identification, persistent NTFS mounts, headless Linux administration, SSH, SFTP, systemd, UFW, IPv4 NAT, incident investigation, change planning, validation and rollback considerations.
 
 ## Architecture
 
@@ -69,7 +70,7 @@ Historical capacity and hardware are based on migration records, not a new physi
 
 SSH and Cockpit are intended for trusted management clients. The public case study omits the media catalog, accounts, live addresses and storage identifiers. [Security and privacy](SECURITY.md)
 
-Open checks include unattended mount persistence, repeat playback under matched conditions and restoring Plex state and media from independent backups. [Acceptance criteria](verification.md#remaining-checks)
+Open checks include repeat playback under matched conditions and restoring Plex state and media from independent backups. [Acceptance criteria](verification.md#remaining-checks)
 
 ## Documentation
 

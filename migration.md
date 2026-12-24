@@ -57,7 +57,7 @@ Additional evidence:
 - Never initialize, format, or repartition a storage disk merely because it is not visible in the application.
 - Confirm the correct disk model/capacity and partition type; investigate power, SATA connection and firmware detection before filesystem changes.
 - UUID-based mounts decouple application paths from device enumeration and desktop session state.
-- Separate original evidence from recommendations. A pre/post file manifest, file hashes, backup restore and repeated unattended reboot test would strengthen formal proof. Those are not documented as completed during this migration.
+- [Routine reboots](verification.md#headless-restarts) later confirmed that the mounts persist and Plex starts automatically. The October migration record lacks a pre/post file manifest, file hashes and a backup restore test.
 - Preserve media and Plex application state as separate backup categories. If migrating metadata or watched history is required, follow Plex's separate server-move procedure instead of this clean deployment approach.
 
 [Return to project](README.md) · [Verification matrix](verification.md) · [Replication runbook](operations.md)

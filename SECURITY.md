@@ -9,7 +9,7 @@ Woodserver is a personal system. This repository documents historical observatio
 | Service | Intended access | Evidence boundary |
 |---|---|---|
 | SSH and SFTP on TCP 22 | Trusted administration clients | SSH and local forwarding worked during migration. |
-| Cockpit on TCP 9090 | Trusted administration clients | Configuration recorded. External isolation has no separate test record here. |
+| Cockpit on TCP 9090 | Trusted administration clients | Routine reboots via the Cockpit terminal confirmed management access. External isolation has no separate test record here. |
 | Plex on TCP 32400 | Approved LAN clients and authorized remote playback through the gateway | A scoped LAN firewall change and a separate remote playback test are documented. |
 
 Keep management ports and file shares off the public internet. Review gateway forwarding and host firewall rules together. Treat the example subnet in the runbook as a placeholder. Confirm mounts and media access before allowing automated library cleanup.

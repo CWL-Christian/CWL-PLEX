@@ -109,8 +109,10 @@ If remote access is required, configure a destination-specific TCP forwarding ru
 
 ## 6. Validation checklist
 
+Use a fresh copy for each deployment. For Woodserver’s observed behavior during routine reboots, see [headless restarts](verification.md#headless-restarts).
+
 - [ ] All expected UUIDs match the recorded pre-change storage inventory.
-- [ ] Every media mount persists after reboot without desktop login.
+- [ ] After a host reboot, confirm that media volumes mount and Plex starts without a desktop login.
 - [ ] Plex can read representative files from each drive.
 - [ ] Service is enabled, active and responding locally.
 - [ ] Direct LAN access and a real client can play media.

@@ -33,6 +33,9 @@
   ],
   "outcomes": {
     "media_drives_retained": 3,
+    "persistent_mounts_confirmed_in_use": true,
+    "plex_autostart_confirmed_in_use": true,
+    "reboot_confirmation_reported": "2026-12-24",
     "historical_nominal_media_capacity_tb": 10,
     "media_loss_reported": false,
     "checksum_audit_completed": false,
